@@ -1,0 +1,8 @@
+[
+  { "id": 1, "nombre": "Matcha Latte Tradicional", "precio": 3200, "categoria": "Bebidas", "emoji": "🍵" },
+  { "id": 2, "nombre": "Sakura Cold Brew", "precio": 2900, "categoria": "Bebidas", "emoji": "🌸☕" },
+  { "id": 3, "nombre": "Iced Matcha Sakura Foam", "precio": 3500, "categoria": "Bebidas", "emoji": "🧊🍵" },
+  { "id": 4, "nombre": "Mochi de Té Verde (x2)", "precio": 2200, "categoria": "Pastelería", "emoji": "🍡" },
+  { "id": 5, "nombre": "Roll de Cerezo y Canela", "precio": 2500, "categoria": "Pastelería", "emoji": "🥐" },
+  { "id": 6, "nombre": "Cheesecake de Matcha", "precio": 2800, "categoria": "Pastelería", "emoji": "🍰" }
+]

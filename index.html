@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sakura & Matcha - Coffee House</title>
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🌸 Sakura & Matcha 🍵</h1>
+        <div class="carrito-icono">
+            🛒 Carrito: $<span id="total-header">0</span>
+        </div>
+    </header>
+
+    <main class="contenedor-principal">
+        <section class="seccion-productos">
+            <h2>Nuestro Menú</h2>
+            <div id="contenedor-productos" class="grid-productos">
+                </div>
+        </section>
+
+        <aside class="seccion-carrito">
+            <h2>Tu Pedido</h2>
+            <div id="items-carrito">
+                <p class="carrito-vacio">El carrito está vacío</p>
+            </div>
+            <div class="totales-carrito">
+                <h3>Total: $<span id="precio-total">0</span></h3>
+                <button id="boton-finalizar" class="btn-deshabilitado" disabled>Finalizar Compra</button>
+            </div>
+        </aside>
+    </main>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
